@@ -1,0 +1,3 @@
+hello from the nested folder
+this line is just a sample
+another hello from subdir
